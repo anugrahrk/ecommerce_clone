@@ -1,0 +1,11 @@
+const express=require("express")
+const router=express.Router()
+const UserRouter=require("./User")
+router.use("/user",UserRouter)
+const ProductRouter=require("./Product")
+router.use("/product",ProductRouter)
+const CartRouter=require("./Cart")
+router.use("/cart",CartRouter)
+const OrderRouter=require("./Order")
+router.use("/order",OrderRouter)
+module.exports=router
